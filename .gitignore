@@ -1,0 +1,11 @@
+# Model-only distribution. New public source files require an explicit entry.
+# This also excludes .env files, keys, local paths, IDE/OS files, dependencies,
+# environments, caches, datasets, logs, weights, databases and generated artifacts.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/cedg.py
+!/graph.py
+!/support.py
+!/loss.py
